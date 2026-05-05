@@ -10,7 +10,7 @@ redirect_from:
 
 ## News
 
-**[Summer 2026]** I will be joining the [Hertie Institute for AI in Brain Health](https://hertie.ai) at the University of Tübingen as a **Junior Group Leader**, where I will start my own research group focused on interpretable foundation models for computational pathology. I am actively looking for motivated people to join — see [Open Positions](#open-positions) below.
+**[Summer 2026]** I will be joining the [Hertie Institute for AI in Brain Health](https://hertie.ai) at the University of Tübingen as a **Junior Group Leader**, where I will start my own research group focused on interpretable foundation models for computational pathology funded by the BMFTR Zukunft eHealth program. I am actively looking for motivated people to join — see [Open Positions](#open-positions) below.
 {: .notice--info}
 
 ---
