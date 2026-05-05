@@ -46,8 +46,8 @@ I am always happy to connect about potential collaborations in medical AI, parti
 
 I am recruiting for my new group at the [Hertie Institute for AI in Brain Health](https://hertie.ai), University of Tübingen, launching summer 2026. No prior experience with medical data is required — openness to interdisciplinary research is what matters most.
 
-**PhD students & Postdoc** — Formal job advertisements will be posted shortly. Check back here in the coming weeks.
+**PhD students & Postdoc:**  Formal job advertisements will be posted shortly. Check back here in the coming weeks.
 
-**Master & Bachelor students** — I have multiple rotation and thesis projects available in interpretable ML for histopathology. Potential topics include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more — I am also happy to discuss your own ideas.
+**Master & Bachelor students:** I have multiple rotation and thesis projects available in interpretable ML for histopathology. Potential topics include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more — I am also happy to discuss your own ideas.
 
 To express interest, email me at [kathi@alum.mit.edu](mailto:kathi@alum.mit.edu) with the subject line **"pathologically curious"** and a few words about your research interests.
