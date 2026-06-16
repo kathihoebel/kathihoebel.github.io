@@ -10,7 +10,7 @@ redirect_from:
 
 ## News
 
-**[Summer 2026]** I will be joining the [Hertie Institute for AI in Brain Health](https://hertie.ai) at the University of Tübingen as a **Junior Group Leader**, where I will start my own research group focused on interpretable foundation models for computational pathology funded by the BMFTR Zukunft eHealth program. I am actively looking for motivated people to join — see [Open Positions](#open-positions) below.
+**[Summer 2026]** I will be joining the [Hertie Institute for AI in Brain Health](https://hertie.ai) at the University of Tübingen as a **Junior Group Leader**, where I will start my own research group focused on making foundation models for computational pathology interpretable funded by the BMFTR Zukunft eHealth program. I am actively looking for motivated people to join — see [Open Positions](#open-positions) below.
 {: .notice--info}
 
 ---
@@ -44,14 +44,14 @@ I am always happy to connect about potential collaborations in medical AI, parti
 
 ## Open Positions
 
-I am recruiting for my new group at the [Hertie Institute for AI in Brain Health](https://hertie.ai), University of Tübingen, launching summer 2026. We are a collaborative and interdisciplinary group developing transparent and trustworthy AI for medical image analysis. No prior experience with medical data is required — openness to interdisciplinary research is what matters most.
+I am recruiting for my new group at the [Hertie Institute for AI in Brain Health](https://hertie.ai), University of Tübingen, launching summer 2026. We are a collaborative and interdisciplinary group developing transparent and trustworthy AI for medical image analysis. No prior experience with medical data is required; what matters most is openness to interdisciplinary research.
 
-Informal inquiries are welcome before submitting a formal application — feel free to email me at [kathi@alum.mit.edu](mailto:kathi@alum.mit.edu) with the subject line **"pathologically curious"**.
+If you are interested in the PhD or postdoc postion, please submit your application via the job portal (links are in the official job ads). Due to the high number of applications I cannot reply to informal inquiried for the two advertised positions. Your application has the highest chance of being considered if you write the cover letter yourself.
 
 ---
 
 ### Postdoc in Interpretable Computational Pathology
-**Full-time · 5 years · Start: July 1, 2026 · Deadline: June 17, 2026** · [Official job ad](https://kathihoebel.github.io/downloads/Postdoc_InterpretableComputationalPathology.pdf)
+**Full-time · up to 5 years · Start: Negotiable · Deadline: July 1st, 2026** · [Official job ad](https://jobs.medizin.uni-tuebingen.de/Job/7602)
 
 You will contribute to the implementation of a funded research agenda focused on multimodal histopathology (specifically glioma diagnosis), while maintaining the creative freedom to refine methodologies that bridge the gap between complex deep learning and clinical utility.
 
@@ -75,7 +75,7 @@ You will contribute to the implementation of a funded research agenda focused on
 ---
 
 ### PhD in Trustworthy AI for Medical Image Analysis
-**75% · 4 years · Start: July 1, 2026 · Deadline: June 17, 2026** · [Official job ad](https://kathihoebel.github.io/downloads/PhD_TrustworthyAI_MedicalImageAnalysis.pdf)
+**75% · 4 years · Start: Negotiable · Deadline: July 1st, 2026** · [Official job ad](https://jobs.medizin.uni-tuebingen.de/Job/7601)
 
 This PhD project focuses on the interpretability of foundation models for automated glioma diagnosis and subtyping, aiming to make these "black-box" systems transparent for clinical use by quantifying biological tumor characteristics.
 
