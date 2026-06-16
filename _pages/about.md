@@ -46,7 +46,7 @@ I am always happy to connect about potential collaborations in medical AI, parti
 
 I am recruiting for my new group at the [Hertie Institute for AI in Brain Health](https://hertie.ai), University of Tübingen, launching summer 2026. We are a collaborative and interdisciplinary group developing transparent and trustworthy AI for medical image analysis. No prior experience with medical data is required; what matters most is openness to interdisciplinary research.
 
-If you are interested in the PhD or postdoc postion, please submit your application via the job portal (links are in the official job ads). Due to the high number of applications I cannot reply to informal inquiried for the two advertised positions. Your application has the highest chance of being considered if you write the cover letter yourself.
+If you are interested in the PhD or postdoc postion, please submit your application via the job portal (links are in the official job ads). Due to the high number of applications, I cannot reply to informal inquiries for the two advertised positions. Also, please consider that your application has the highest chance of getting considered if you write the cover letter yourself.
 
 ---
 
@@ -65,7 +65,7 @@ You will contribute to the implementation of a funded research agenda focused on
 - PhD in a computational field (Computer Science, Data Science, Biomedical Informatics, or related)
 - Strong programming skills (Python or R) and experience with large-scale ML pipelines
 - Track record of scientific rigor evidenced by first-authored publications
-- Excellent written and spoken English — German is **not** required
+- Excellent written and spoken English; German is **not** required
 
 **Preferred**
 - Experience with digital pathology or other clinical imaging modalities
@@ -89,7 +89,7 @@ This PhD project focuses on the interpretability of foundation models for automa
 - Master's degree (or equivalent) in a quantitative field (e.g., Computer Science, Physics, Data Science, Biomedical Engineering, or Neuroscience)
 - Programming skills (Python or R) and prior experience with ML/DL applications
 - High degree of independent thinking and curiosity
-- Functional command of English — German is **not** required
+- Functional command of English; German is **not** required
 
 **Preferred**
 - Interest in oncology or neuropathology (prior medical knowledge not required)
@@ -100,6 +100,6 @@ This PhD project focuses on the interpretability of foundation models for automa
 
 ### Master & Bachelor Students
 
-I have multiple rotation and thesis projects available in interpretable ML for histopathology. Topics are flexible — potential directions include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more. I am also happy to discuss your own ideas.
+I have multiple rotation and thesis projects available in interpretable ML for histopathology. The topics are flexible, potential directions include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more. I am also happy to discuss your own ideas.
 
 To get in touch, email [kathi@alum.mit.edu](mailto:kathi@alum.mit.edu) with the subject line **"pathologically curious"** and a few words about your research interests.
