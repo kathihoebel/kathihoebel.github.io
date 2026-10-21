@@ -80,11 +80,11 @@ analytics:
 
 # Site Author
 author:
-  name             : "Kathi Hoebel"
+  name             : "Katharina Hoebel"
   avatar           : "Kathi.jpg"
   bio              : "Independent Research Group Leader"
   location         : "Tübingen, Germany"
-  employer         : "Hertie Institute for AI in Brain Health, University of Tübingen"
+  employer         : "Hertie Institute for AI in Brain Health<br>University of Tübingen"
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=katharina+hoebel"
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=UpGsAykAAAAJ"
   email            : "k.hoebel@uni-tuebingen.de"

@@ -220,6 +220,13 @@
     white-space: nowrap;
   }
 
+  li.author__employer {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25em;
+    white-space: normal;
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
