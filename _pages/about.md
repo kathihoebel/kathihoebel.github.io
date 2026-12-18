@@ -50,10 +50,10 @@ My group at the [Hertie Institute for AI in Brain Health](https://hertie.ai), Un
 
 ### PhD Students
 
-If you are interested in doing a PhD with me, please consider applying through [IMPRS-IS](https://imprs.is.mpg.de/application). The application deadline for the 2027 cohort is November 15, 2026.
+I recruit PhD students only through [IMPRS-IS](https://imprs.is.mpg.de/application). If you are interested in doing a PhD with me, please apply there. The IMPRS-IS application cycle for this year has closed. I do not respond to PhD applications or inquiries sent to me directly.
 
 ### Master & Bachelor Students
 
-I have multiple rotation and thesis projects available in interpretable ML for histopathology. The topics are flexible, potential directions include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more. I am also happy to discuss your own ideas.
+I have multiple rotation and thesis projects available in interpretable ML for histopathology. The topics are flexible; potential directions include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more. I do not offer funding for these projects.
 
-To get in touch, email [k.hoebel@uni-tuebingen.de](mailto:k.hoebel@uni-tuebingen.de) with the subject line **"pathologically curious"** and a few words about your research interests.
+To get in touch, email [k.hoebel@uni-tuebingen.de](mailto:k.hoebel@uni-tuebingen.de) with the subject line **"pathologically curious"** and a few words about your research interests. I won't reply to emails that don't follow these instructions.
