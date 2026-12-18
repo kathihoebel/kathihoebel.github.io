@@ -54,6 +54,6 @@ I recruit PhD students only through [IMPRS-IS](https://imprs.is.mpg.de/applicati
 
 ### Master & Bachelor Students
 
-I have multiple rotation and thesis projects available in interpretable ML for histopathology. The topics are flexible; potential directions include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more. I do not offer funding for these projects.
+I have multiple rotation and thesis projects available in interpretable ML for histopathology. The topics are flexible; potential directions include agentic systems to quantify pathologic concepts, interpretable attention maps for glioma diagnosis, and more. I do not offer funding for research completed as part of a bachelor's/master's degree.
 
 To get in touch, email [k.hoebel@uni-tuebingen.de](mailto:k.hoebel@uni-tuebingen.de) with the subject line **"pathologically curious"** and a few words about your research interests. I won't reply to emails that don't follow these instructions.
